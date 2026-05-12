@@ -1,0 +1,17 @@
+| Columns    | Type    |
+| ---------- | ------- |
+| state_id   | INTEGER |
+| state_name | TEXT    |
+| population | INTEGER |
+
+**District Table**
+
+| Columns       | Type    |
+| ------------- | ------- |
+| district_id   | INTEGER |
+| district_name | TEXT    |
+| state_id      | INTEGER |
+| cases         | INTEGER |
+| cured         | INTEGER |
+| active        | INTEGER |
+| deaths        | INTEGER |
